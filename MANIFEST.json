@@ -1,0 +1,514 @@
+{
+ ".gitignore": {
+  "bytes": 50,
+  "sha256": "92ab4213711266c3"
+ },
+ "CHANGELOG.md": {
+  "bytes": 7500,
+  "sha256": "40c29f40657f3127"
+ },
+ "DEPLOYMENT_GUIDE.md": {
+  "bytes": 1618,
+  "sha256": "da39bec964e1599f"
+ },
+ "DESIGN_SPEC.md": {
+  "bytes": 903,
+  "sha256": "20fa6c8309a4644b"
+ },
+ "FILE_CHANGES.md": {
+  "bytes": 3437,
+  "sha256": "ce453141f6573ac3"
+ },
+ "FINAL_PROMPT.md": {
+  "bytes": 476,
+  "sha256": "cb61c88a25cdaf59"
+ },
+ "PROJECT_ANALYSIS.md": {
+  "bytes": 4070,
+  "sha256": "523c73a4472d4c90"
+ },
+ "README.md": {
+  "bytes": 5042,
+  "sha256": "0d85c8985f37d095"
+ },
+ "TEST_REPORT.md": {
+  "bytes": 7652,
+  "sha256": "b449b62e7ad3db5a"
+ },
+ "android/capacitor.config.json": {
+  "bytes": 153,
+  "sha256": "a6a04db5cade7720"
+ },
+ "android/package.json": {
+  "bytes": 261,
+  "sha256": "95fbc37025216279"
+ },
+ "android/resources/icon-background.png": {
+  "bytes": 5338,
+  "sha256": "bc0f2809658d9b57"
+ },
+ "android/resources/icon-foreground.png": {
+  "bytes": 214282,
+  "sha256": "1cf2d380530d54c2"
+ },
+ "android/resources/icon.png": {
+  "bytes": 252916,
+  "sha256": "e28a08f5d93acadd"
+ },
+ "android/resources/splash.png": {
+  "bytes": 323711,
+  "sha256": "501b70e9340c983a"
+ },
+ "config/app.config.js": {
+  "bytes": 3343,
+  "sha256": "c69d52c352db68c1"
+ },
+ "config/fox.config.js": {
+  "bytes": 3449,
+  "sha256": "915da0b642aec198"
+ },
+ "content/articles/01-bitcoin-drop.svg": {
+  "bytes": 5352,
+  "sha256": "755cb034872602fa"
+ },
+ "content/articles/01-bitcoin-drop.txt": {
+  "bytes": 11160,
+  "sha256": "e0a0fb9cfa295183"
+ },
+ "content/banners/01-lab.svg": {
+  "bytes": 5023,
+  "sha256": "078abef1e7ddeca3"
+ },
+ "content/banners/01-lab.txt": {
+  "bytes": 871,
+  "sha256": "4238cf1590555250"
+ },
+ "content/banners/02-lab_tools.svg": {
+  "bytes": 5721,
+  "sha256": "040a23a9e9eacf07"
+ },
+ "content/banners/02-lab_tools.txt": {
+  "bytes": 1001,
+  "sha256": "b6a87a3c5ef18759"
+ },
+ "content/banners/03-journal.svg": {
+  "bytes": 4513,
+  "sha256": "ae89ae32385382da"
+ },
+ "content/banners/03-journal.txt": {
+  "bytes": 923,
+  "sha256": "e856ea59bdadd29c"
+ },
+ "content/content.js": {
+  "bytes": 14737,
+  "sha256": "5f810fe31a69d6f6"
+ },
+ "content/examples/04-session.svg": {
+  "bytes": 1363,
+  "sha256": "04c0b3712449335a"
+ },
+ "content/examples/04-session.txt": {
+  "bytes": 949,
+  "sha256": "2d4bcdb77eae588b"
+ },
+ "css/articles.css": {
+  "bytes": 2407,
+  "sha256": "8dc2adfcb0ba68e4"
+ },
+ "css/aurora.css": {
+  "bytes": 1682,
+  "sha256": "c2d9f68b6c6f4ad2"
+ },
+ "css/base.css": {
+  "bytes": 1139,
+  "sha256": "7895f95e444d3c4c"
+ },
+ "css/brand.css": {
+  "bytes": 3349,
+  "sha256": "2b3ff1581c5507e9"
+ },
+ "css/components.css": {
+  "bytes": 4366,
+  "sha256": "4e79198068c29836"
+ },
+ "css/drawer.css": {
+  "bytes": 1485,
+  "sha256": "2bbf45750f9a5bd8"
+ },
+ "css/fox.css": {
+  "bytes": 358,
+  "sha256": "b00264e8a2cb79ec"
+ },
+ "css/hero.css": {
+  "bytes": 3774,
+  "sha256": "7fded37c325a3880"
+ },
+ "css/hero3d.css": {
+  "bytes": 4448,
+  "sha256": "ce6f0c62a1913143"
+ },
+ "css/live-price.css": {
+  "bytes": 2952,
+  "sha256": "1aa04fb9f764d662"
+ },
+ "css/menu-effects.css": {
+  "bytes": 5168,
+  "sha256": "27d9601f4fa8c65e"
+ },
+ "css/pages.css": {
+  "bytes": 4786,
+  "sha256": "73e64e2bb518824c"
+ },
+ "css/splash.css": {
+  "bytes": 817,
+  "sha256": "60635188e0b8c7af"
+ },
+ "css/theme.css": {
+  "bytes": 343,
+  "sha256": "9c59c9aca2bca737"
+ },
+ "css/ticker.css": {
+  "bytes": 1996,
+  "sha256": "9b14e82655fc1251"
+ },
+ "css/toast.css": {
+  "bytes": 484,
+  "sha256": "65fd20c790d0ae02"
+ },
+ "css/trades.css": {
+  "bytes": 2652,
+  "sha256": "a245a999fc5d8a21"
+ },
+ "docs/ADDING-VIDEOS.md": {
+  "bytes": 2614,
+  "sha256": "7bd8f4e4af8b63f1"
+ },
+ "docs/APK.md": {
+  "bytes": 1228,
+  "sha256": "693d769b0465570f"
+ },
+ "docs/ARCHITECTURE.md": {
+  "bytes": 4017,
+  "sha256": "15c913dfc8e8be8c"
+ },
+ "docs/CHANGELOG.md": {
+  "bytes": 7500,
+  "sha256": "40c29f40657f3127"
+ },
+ "docs/CONTENT.md": {
+  "bytes": 4760,
+  "sha256": "a4047c8723f56a8f"
+ },
+ "docs/DEPLOYMENT_GUIDE.md": {
+  "bytes": 1618,
+  "sha256": "da39bec964e1599f"
+ },
+ "docs/DESIGN_SPEC.md": {
+  "bytes": 903,
+  "sha256": "20fa6c8309a4644b"
+ },
+ "docs/FILE_CHANGES.md": {
+  "bytes": 3437,
+  "sha256": "ce453141f6573ac3"
+ },
+ "docs/FINAL_PROMPT.md": {
+  "bytes": 476,
+  "sha256": "cb61c88a25cdaf59"
+ },
+ "docs/FOXPIPO_v0_17_3_Documentation.pdf": {
+  "bytes": 154864,
+  "sha256": "6c665b312f36f354"
+ },
+ "docs/LANGUAGES.md": {
+  "bytes": 1259,
+  "sha256": "db83cf594bce861d"
+ },
+ "docs/PROJECT_ANALYSIS.md": {
+  "bytes": 4070,
+  "sha256": "523c73a4472d4c90"
+ },
+ "docs/TEST_REPORT.md": {
+  "bytes": 7652,
+  "sha256": "b449b62e7ad3db5a"
+ },
+ "fox/cubes/education.mp4": {
+  "bytes": 595875,
+  "sha256": "9c868ba4c12bf257"
+ },
+ "fox/cubes/journal.mp4": {
+  "bytes": 457796,
+  "sha256": "7263dfdc21c07a9f"
+ },
+ "fox/menu/effect-1.mp4": {
+  "bytes": 597564,
+  "sha256": "cd16a034d75f4f0a"
+ },
+ "fox/splash/logo-mission-poster.jpg": {
+  "bytes": 32172,
+  "sha256": "92bdef7002623192"
+ },
+ "fox/splash/logo-mission.mp4": {
+  "bytes": 513868,
+  "sha256": "6c3f10d4049d810a"
+ },
+ "icons/apple-touch-icon.png": {
+  "bytes": 21215,
+  "sha256": "7e32959c7216980c"
+ },
+ "icons/favicon-32.png": {
+  "bytes": 1588,
+  "sha256": "996c27ce22ebf2be"
+ },
+ "icons/favicon-64.png": {
+  "bytes": 4773,
+  "sha256": "e7d4262f343c5adb"
+ },
+ "icons/icon-192.png": {
+  "bytes": 23296,
+  "sha256": "3f51add938c1f194"
+ },
+ "icons/icon-512.png": {
+  "bytes": 115792,
+  "sha256": "40051fd3d6dc3091"
+ },
+ "icons/icon-maskable-512.png": {
+  "bytes": 85049,
+  "sha256": "9b8261d8c5f7f665"
+ },
+ "icons/logo-1024.png": {
+  "bytes": 455114,
+  "sha256": "98703590762a43fb"
+ },
+ "icons/logo-header.png": {
+  "bytes": 50511,
+  "sha256": "41844b9034e39a8c"
+ },
+ "icons/logo-master.png": {
+  "bytes": 1669059,
+  "sha256": "9b3906ebbbf42b6f"
+ },
+ "incoming/README.md": {
+  "bytes": 65,
+  "sha256": "c9a2b1a7a5b44e40"
+ },
+ "index.html": {
+  "bytes": 8007,
+  "sha256": "7d5003fa61a4b566"
+ },
+ "js/core/boot.js": {
+  "bytes": 3007,
+  "sha256": "36ef228827d515a3"
+ },
+ "js/core/fp.js": {
+  "bytes": 506,
+  "sha256": "e1f056330d5ab592"
+ },
+ "js/core/icons.js": {
+  "bytes": 3265,
+  "sha256": "039c18ea27615e33"
+ },
+ "js/core/pwa.js": {
+  "bytes": 279,
+  "sha256": "2fa83dab4d2228f2"
+ },
+ "js/core/router.js": {
+  "bytes": 1581,
+  "sha256": "b59a188e1d7ed7c7"
+ },
+ "js/core/storage.js": {
+  "bytes": 2043,
+  "sha256": "0a3738bc68dbbf31"
+ },
+ "js/core/utils.js": {
+  "bytes": 753,
+  "sha256": "a193ae3bd0f6f98f"
+ },
+ "js/data/hero-art.js": {
+  "bytes": 20296,
+  "sha256": "674b13aa998a4f8c"
+ },
+ "js/effects/fox-player.js": {
+  "bytes": 4464,
+  "sha256": "89dadd12454d604c"
+ },
+ "js/effects/hero3d.js": {
+  "bytes": 3108,
+  "sha256": "2d4a6b2ffc8d5149"
+ },
+ "js/effects/menu-cubes.js": {
+  "bytes": 8066,
+  "sha256": "d358d516510365ad"
+ },
+ "js/effects/page-fox.js": {
+  "bytes": 1748,
+  "sha256": "05c1d5bbfee3d7ae"
+ },
+ "js/effects/particles-legacy.js": {
+  "bytes": 7977,
+  "sha256": "adf444647bd6175e"
+ },
+ "js/effects/particles.js": {
+  "bytes": 16003,
+  "sha256": "3cf3243ce936b116"
+ },
+ "js/effects/splash.js": {
+  "bytes": 4358,
+  "sha256": "817746ea748b6c77"
+ },
+ "js/i18n/i18n.js": {
+  "bytes": 958,
+  "sha256": "057c1dcd40a89d01"
+ },
+ "js/i18n/lang.ar.js": {
+  "bytes": 26103,
+  "sha256": "770c66b2a414a653"
+ },
+ "js/i18n/lang.en.js": {
+  "bytes": 17201,
+  "sha256": "a03e77e0f10b8c11"
+ },
+ "js/i18n/lang.fa.js": {
+  "bytes": 25126,
+  "sha256": "0b9c39d0d710f800"
+ },
+ "js/logic/auto-close.js": {
+  "bytes": 3273,
+  "sha256": "1e0a0f0502f02b70"
+ },
+ "js/logic/calc-core.js": {
+  "bytes": 864,
+  "sha256": "96cadc18cc33e77a"
+ },
+ "js/logic/form.js": {
+  "bytes": 4126,
+  "sha256": "e14b056b6834da12"
+ },
+ "js/logic/open-trades.js": {
+  "bytes": 5920,
+  "sha256": "53ae920044dd6b8b"
+ },
+ "js/logic/price-feed.js": {
+  "bytes": 3589,
+  "sha256": "f089236301899f48"
+ },
+ "js/logic/run.js": {
+  "bytes": 4760,
+  "sha256": "d773754eb2d6a4ca"
+ },
+ "js/pages/coming-soon.js": {
+  "bytes": 393,
+  "sha256": "82b679d74f49d173"
+ },
+ "js/pages/dev-pages.js": {
+  "bytes": 2355,
+  "sha256": "40537bd46ce8fc9f"
+ },
+ "js/pages/journal-chart.js": {
+  "bytes": 26228,
+  "sha256": "65f94487593a4abf"
+ },
+ "js/pages/journal-list.js": {
+  "bytes": 3523,
+  "sha256": "6628dcec8d662c2d"
+ },
+ "js/pages/journal.js": {
+  "bytes": 4418,
+  "sha256": "a7e533a5a35bfcb7"
+ },
+ "js/pages/settings.js": {
+  "bytes": 1635,
+  "sha256": "ff1b444793e99d9b"
+ },
+ "js/tests/tests.js": {
+  "bytes": 2853,
+  "sha256": "7073789e22afe2a2"
+ },
+ "js/ui/articles.js": {
+  "bytes": 3512,
+  "sha256": "887a919f9f1444ad"
+ },
+ "js/ui/hero-banner.js": {
+  "bytes": 9126,
+  "sha256": "bd89a3b75e9a8960"
+ },
+ "js/ui/look-controls.js": {
+  "bytes": 538,
+  "sha256": "3799056bb7c2e74e"
+ },
+ "js/ui/look.js": {
+  "bytes": 867,
+  "sha256": "17a0a2b92f6cc598"
+ },
+ "js/ui/price-card.js": {
+  "bytes": 1076,
+  "sha256": "e46d132b5689e8fb"
+ },
+ "js/ui/ticker.js": {
+  "bytes": 4147,
+  "sha256": "47f7d943ccdac3ab"
+ },
+ "manifest.webmanifest": {
+  "bytes": 611,
+  "sha256": "e3320e62c875bab2"
+ },
+ "sw.js": {
+  "bytes": 1055,
+  "sha256": "c4621db352559161"
+ },
+ "tools/build-content.py": {
+  "bytes": 5430,
+  "sha256": "c6382676864e61ff"
+ },
+ "tools/bundle.py": {
+  "bytes": 2244,
+  "sha256": "a1cb8690d17c6ab9"
+ },
+ "tools/check.py": {
+  "bytes": 2670,
+  "sha256": "e48cc0c9f63380f6"
+ },
+ "tools/e2e-report.json": {
+  "bytes": 6568,
+  "sha256": "fe63474229222255"
+ },
+ "tools/e2e.py": {
+  "bytes": 21118,
+  "sha256": "2a83dee84bc20fb6"
+ },
+ "tools/prepare-www.js": {
+  "bytes": 504,
+  "sha256": "2d29c575f939e08a"
+ },
+ "views/about.view.js": {
+  "bytes": 792,
+  "sha256": "e1ea0724f489b649"
+ },
+ "views/articles.view.js": {
+  "bytes": 506,
+  "sha256": "adf7bba484f54ad7"
+ },
+ "views/broker.view.js": {
+  "bytes": 477,
+  "sha256": "f56ae2265a141052"
+ },
+ "views/calc.view.js": {
+  "bytes": 1158,
+  "sha256": "bb8c864974a5b852"
+ },
+ "views/dev.view.js": {
+  "bytes": 462,
+  "sha256": "8660f5c57679937d"
+ },
+ "views/journal.view.js": {
+  "bytes": 4891,
+  "sha256": "e8875e97ea871226"
+ },
+ "views/lab.view.js": {
+  "bytes": 1291,
+  "sha256": "3d0ac33733b51ae3"
+ },
+ "views/settings.view.js": {
+  "bytes": 3159,
+  "sha256": "ba2365fb6b1a3deb"
+ }
+}
